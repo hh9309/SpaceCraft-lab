@@ -1,0 +1,6 @@
+{
+  "name": "SpaceCraft 3D",
+  "description": "3D Spatial Computing AI Laboratory focusing on linear algebra, homogeneous matrices, MVP camera pipeline, and skeletal animation, with real-time computations and an active AI mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
